@@ -6,6 +6,9 @@ Atlas interviews the people inside an organisation, learns how work really runs,
 
 *This page describes the product. The source code is private.*
 
+![Atlas overview: people interviewed, workflows found, recommendations and the cost of manual work](screenshots/overview.png)
+<sub>Overview for a demonstration organisation, Mopane Microfinance (fictional).</sub>
+
 ---
 
 ## The problem
@@ -29,6 +32,16 @@ Organisations are told to adopt AI, but rarely know where it would help. Consult
 - **Recommendations**, each with its evidence, cost and before-and-after workflow diagram
 - **Ask Atlas**: questions answered from the organisation's own findings
 - **Build requests** and a delivery back office with strict separation between partners
+
+## Inside Atlas
+
+**Interviews.** Every department's progress, at a glance.
+
+![Atlas interviews: progress by department](screenshots/interviews.png)
+
+**Systems.** Every system staff named, including spreadsheets and paper, and whether Atlas can reach it.
+
+![Atlas systems: tools named in interviews and how Atlas can reach them](screenshots/systems.png)
 
 ## Trust by design
 
