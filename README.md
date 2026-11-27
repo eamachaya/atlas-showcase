@@ -11,6 +11,14 @@ Atlas interviews the people inside an organisation, learns how work really runs,
 
 ---
 
+## Recently shipped
+
+*Updated 27 November 2026*
+
+- **26 read-only connectors** to the systems organisations already use: accounting, CRM, helpdesk, HR and project tools. Jira, Xero, Zendesk and Sage proven against live vendor systems.
+- **Connector engine**: read-only enforced at runtime, every vendor call audited, names replaced with pseudonyms before anything is stored.
+- **Pilot infrastructure**: staging environment, automated backups and monitoring ahead of Q1 deployments.
+
 ## The problem
 
 Organisations are told to adopt AI, but rarely know where it would help. Consultants are expensive and slow, and off-the-shelf tools are sold without any knowledge of the organisation's own workflows. The result is wasted spend, or no adoption at all.
@@ -52,7 +60,7 @@ Organisations are told to adopt AI, but rarely know where it would help. Consult
 
 ## How it is built
 
-TypeScript and Next.js, Postgres, and large language models behind a provider layer so models can change per client. Twenty-three milestones shipped, each with written acceptance criteria, and 90 automated test files. Built by Emmanuel Machaya with Claude Code.
+TypeScript and Next.js, Postgres, and large language models behind a provider layer so models can change per client. Thirty milestones shipped, each with written acceptance criteria, and a test suite of 110 files and 1,188 tests. Built by Emmanuel Machaya with Claude Code.
 
 ## Status
 
